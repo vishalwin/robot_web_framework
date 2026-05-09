@@ -1,5 +1,5 @@
 *** Settings ***
-Library    SeleniumLibrary
+
 Resource   ../resources/login_keywords.robot
 
 *** Test Cases ***
